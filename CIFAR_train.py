@@ -92,7 +92,7 @@ net.to(device)             # 把模型放到 GPU
 criterion = nn.CrossEntropyLoss()                   # 交叉熵损失 （分类任务标准）
 optimizer = optim.SGD(                              # 随机梯度下降
     net.parameters(),                               # 需要更新的参数
-    lr=0.2                                          # 学习率
+    lr=0.02                                          # 学习率
     )     
 
 # ==================== 8. 训练模型 ====================
